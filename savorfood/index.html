@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Savor Foods - Daily Sales Report</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="p-5 bg-secondary">
+
+    <div class="container bg-white p-4 rounded shadow">
+        <h2 class="text-center mb-4">Savor Foods End-of-Day Report</h2>
+        
+        <table class="table table-dark table-striped">
+            <thead>
+                <tr>
+                    <th>Item Name</th>
+                    <th>Quantity Sold</th>
+                </tr>
+            </thead>
+            <tbody>
+                <?php
+                // 1. Associative Array (Named Keys)
+                $dailySales = [
+                    "Chicken Pulao" => 450, 
+                    "Zinger Burger"  => 200, 
+                    "Fries"          => 150
+                ];
+
+                // 2. Foreach Loop to generate table rows
+                foreach ($dailySales as $item => $quantity) {
+                    echo "<tr>";
+                    echo "<td>$item</td>";     // Key (Food Name)
+                    echo "<td>$quantity</td>"; // Value (Sold Quantity)
+                    echo "</tr>";
+                }
+                ?>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
